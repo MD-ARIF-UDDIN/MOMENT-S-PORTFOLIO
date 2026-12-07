@@ -256,7 +256,7 @@ ${formData.message || "I would like to inquire about date availability and booki
                         type="text"
                         id="name"
                         name="name"
-                        placeholder="e.g. Shahariar Siddiq"
+                        placeholder="e.g. AL SHAHRIAR BABU"
                         value={formData.name}
                         onChange={handleChange}
                         required
